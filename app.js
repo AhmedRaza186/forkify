@@ -68,7 +68,7 @@ let ingredients = recipe.ingredients.map(item => {
    ${ingredients}
     </div>
     </section>
-    <!-- HOW TO COOK --> <section class="howToCook"> <h3>HOW TO COOK IT</h3> <p> This recipe was carefully designed and tested by <a href="https://www.101cookbooks.com" target="_blank"><b>101 Cookbooks</b></a>. Please check out directions at their website. </p>
+    <section class="howToCook"> <h3>HOW TO COOK IT</h3> <p> This recipe was carefully designed and tested by <a href="https://www.101cookbooks.com" target="_blank"><b>101 Cookbooks</b></a>. Please check out directions at their website. </p>
     </section>
     `
 
