@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <div class="icons">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+                <div class="text">forkify</div>
+            </div>
+            <div class="searchBox">
+                <input type="text" id="searchInput" placeholder="Search Over 1,000,000 recipes">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+            </div>
+            <div class="others">
+                <div class="addRecipe disabled"><i class="fa-regular fa-pen-to-square"></i>Add Recipes</div>
+                <div class="bookMarks disabled"><i class="fa-regular fa-bookmark"></i>Bookmarks</div>
+            </div>
+        </header>
+        <main>
+            <div class="recipesSide">
+                <!-- All searched recpies found here -->
+            </div>
+            <div class="recipesDetails">
+                <!-- Recipe Details will shown here  -->
+            </div>
+
+        </main>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>
