@@ -76,6 +76,5 @@ let ingredients = recipe.ingredients.map(item => {
 function back(){
   document.querySelector('.recipesSide').classList.remove('hidden')
   document.querySelector('.recipesDetails').classList.remove('active')
-  console.log('chala')
   document.querySelector('.recipesSide').scrollTop = 0
 }
